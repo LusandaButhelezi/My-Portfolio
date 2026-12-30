@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lusanda Buthelezi | Junior software developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f7f6;--fg:#102a2c;--soft:#4b6365;--line:#c9d9d7;--card:#fff;--accent:#0b6e69;--mark:#ffd36b}
+:root[data-theme=dark]{--bg:#0e2426;--fg:#e8f3f1;--soft:#a3bfbc;--line:#285053;--card:#143134;--accent:#6fd6cb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 'Source Sans 3',sans-serif}
+h1,h2,h3,.name{font-family:'Bricolage Grotesque',sans-serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.2rem,5vw,3.6rem)}h2{font-size:2rem}h3{font-size:1.2rem}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding-block:14px}
+nav a{color:var(--fg);text-decoration:none}
+.name{margin:0 auto 0 0;font-size:1.3rem}
+button{font:inherit;background:none;color:var(--fg);border:1px solid var(--line);border-radius:6px;cursor:pointer}
+section{padding-block:56px;border-bottom:1px solid var(--line)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:40px;align-items:center}
+.btn{display:inline-block;padding:10px 20px;margin:8px 10px 0 0;border:2px solid var(--accent);border-radius:6px;text-decoration:none;font-weight:600}
+.btn.main{background:var(--accent);color:var(--bg)}
+pre{background:#0b1d1f;color:#d7efec;padding:22px;border-radius:10px;overflow-x:auto;font-size:15px;margin:0}
+pre b{color:var(--mark)}
+dl{display:grid;grid-template-columns:minmax(120px,220px) 1fr;gap:14px 24px;margin:0}
+dt{font-weight:600}dd{margin:0;color:var(--soft)}
+.item{border-left:4px solid var(--accent);padding-left:20px;margin-bottom:32px}
+.item p,.item ul{margin:.3em 0}
+.when{color:var(--soft)}
+@media(max-width:560px){dl{grid-template-columns:1fr;gap:4px}dd{margin-bottom:14px}header{position:static}}
+h1{background:linear-gradient(transparent 92%,var(--mark) 92%)}
+#qs button{padding:6px 16px;margin:0 4px 10px 0;border:2px solid var(--accent);border-radius:30px;font-weight:600}
+#qs button[aria-pressed=true]{background:var(--mark);color:#102a2c;border-color:var(--mark)}
+pre{min-height:230px;box-shadow:10px 10px 0 var(--mark)}
+#projects .item{background:var(--card);border:2px solid var(--line);border-top:10px solid var(--c);border-radius:14px;padding:22px;height:100%;margin:0;transition:transform .2s}
+#projects .item:hover{transform:translateY(-6px) rotate(-1deg)}
+#projects .item:nth-child(1){--c:#ff7a66}#projects .item:nth-child(2){--c:#ffc83d}#projects .item:nth-child(3){--c:#35b7a6}#projects .item:nth-child(4){--c:#8a7cf0}
+#projects .two{align-items:stretch!important;gap:24px}
+.btn{transition:transform .15s}.btn:hover{transform:scale(1.06)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main">
+<p class="name">Lusanda Buthelezi</p>
+<a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
+<button id="theme" type="button">Dark mode</button>
+</nav></header>
+<main class="wrap">
+
+<section class="two">
+<div>
+<h1>Hi, I’m Lusanda. I build database-driven software.</h1>
+<p>BSc IT graduate (Computer Science and Physics) in Johannesburg, working with C#, ASP.NET Core, SQL Server and Python. Looking for a junior software developer role, with a keen interest in data.</p>
+<a class="btn main" href="#contact">Contact me</a><a class="btn" href="Lusanda_Buthelezi_CV.pdf" download>Download my CV</a>
+</div>
+<div>
+<p><strong>Run a query to get to know me</strong> 👇</p>
+<div id="qs"><button type="button" data-q="stack">My stack</button> <button type="button" data-q="wins">Wins</button> <button type="button" data-q="next">Learning next</button></div>
+<pre id="out" aria-live="polite"></pre>
+</div>
+</section>
+
+<section id="skills">
+<h2>🛠️ What I do</h2>
+<dl>
+<dt>Web apps</dt><dd>C#, ASP.NET Core MVC (.NET 9), Entity Framework Core, Identity, Repository Pattern</dd>
+<dt>Databases</dt><dd>SQL Server, T-SQL, MySQL: schema design, stored procedures, triggers, transactions</dd>
+<dt>Python</dt><dd>Command-line tools with argparse, JSON storage and pytest tests</dd>
+<dt>Tools</dt><dd>Visual Studio, Git, GitHub, Excel</dd>
+<dt>Currently learning</dt><dd>Microsoft Azure and Blazor</dd>
+</dl>
+</section>
+
+<section id="projects">
+<h2>🚀 Projects</h2>
+<div class="two" style="align-items:start">
+<div class="item"><h3>Event Registration System</h3><p>ASP.NET Core MVC app for browsing events and registering attendees, with live spot counts, validation and a block on full events.</p><a href="https://github.com/LusandaButhelezi/Event_System">View Event System code</a></div>
+<div class="item"><h3>AdventureBooksDB</h3><p>T-SQL stored procedures for reports and recommendations, transaction-safe updates and a ratings trigger.</p><a href="https://github.com/LusandaButhelezi/AdventureBooksDB">View AdventureBooksDB code</a></div>
+<div class="item"><h3>Job Application Tracker</h3><p>Python command-line app that tracks applications by status, covered by ten pytest tests.</p><a href="https://github.com/LusandaButhelezi/Job-Tracker-">View Job Tracker code</a></div>
+<div class="item"><h3>CarParts</h3><p>ASP.NET Core MVC app with user sign-in through ASP.NET Core Identity and a repository-based data layer.</p><a href="https://github.com/LusandaButhelezi/CarParts">View CarParts code</a></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>💼 Experience</h2>
+<div class="item"><h3>Peer Mentor and Academic &amp; Wellness Committee Member</h3><p class="when">Allan Gray Orbis Foundation, 2025 to 2026</p><p>Mentored two students into university life and helped develop study-planning and community initiatives.</p></div>
+<div class="item"><h3>Virtual Assistant, Ayizidlele Services &amp; Projects</h3><p class="when">2024 to 2025</p><p>Worked with clients daily, booked their appointments and streamlined routines so the team could process five more clients a day.</p></div>
+<div class="item"><h3>Team lead, university parking system (coursework)</h3><p class="when">2026</p><p>Led seven people in documenting a proposed parking and permit system through the software development life cycle.</p></div>
+</section>
+
+<section id="achievements">
+<h2>🏆 Achievements and education</h2>
+<div class="item"><h3>Founder’s Pitch winner, 2025</h3><p>Pitched an idea-stage marketplace connecting students, starting with tech students, to work opportunities.</p></div>
+<div class="item"><h3>Allan Gray Orbis Foundation Candidate Fellow</h3><p class="when">2023 to 2026</p></div>
+<div class="item"><h3>BSc Information Technology, Computer Science and Physics</h3><p class="when">University of the Free State, 2024 to 2026</p></div>
+</section>
+
+<section id="contact">
+<h2>👋 Contact me</h2>
+<p>I’m open to junior developer and data roles.</p>
+<a class="btn main" href="mailto:buthelezilusanda336@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/lusanda-buthelezi-748356233">LinkedIn</a><a class="btn" href="https://github.com/LusandaButhelezi">GitHub</a>
+</section>
+</main>
+<script>
+const root=document.documentElement,btn=document.getElementById('theme');
+function set(d){root.dataset.theme=d?'dark':'light';btn.textContent=d?'Light mode':'Dark mode'}
+set(matchMedia('(prefers-color-scheme: dark)').matches);
+btn.onclick=()=>set(root.dataset.theme!=='dark');
+const data={stack:["SELECT skill FROM toolbox;",["C# and ASP.NET Core","SQL Server and T-SQL","Python and pytest","Git and GitHub"]],
+wins:["SELECT win FROM highlights;",["Founder’s Pitch winner 2025","Allan Gray Orbis Fellow","Led a team of seven","BSc IT completed"]],
+next:["SELECT topic FROM learning;",["Microsoft Azure","Blazor"]]};
+const qs=document.querySelectorAll('#qs button');
+function run(k){const[q,r]=data[k];document.getElementById('out').textContent=q+"\n\n"+r.map(x=>"✔ "+x).join("\n")+"\n\n("+r.length+" rows)";qs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.q===k))}
+qs.forEach(b=>b.onclick=()=>run(b.dataset.q));run('stack');
+</script>
+</body>
+</html>
